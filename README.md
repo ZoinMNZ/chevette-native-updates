@@ -1,11 +1,24 @@
 # Chevette AMD Nativo
 
-Canal de distribuição para Windows e placas AMD Radeon. **A versão 1.0.0 está em desenvolvimento.** Ainda não há pacote para baixar neste canal.
+Canal de atualizações para Windows x64 e placas AMD Radeon.
+
+## Versão de testes 1.0.0
+
+[Baixar para Windows](https://github.com/ZoinMNZ/chevette-native-updates/releases/download/v1.0.0/chevette-win64.zip) · [Notas da versão](https://github.com/ZoinMNZ/chevette-native-updates/releases/tag/v1.0.0) · [SHA-256](https://github.com/ZoinMNZ/chevette-native-updates/releases/download/v1.0.0/SHA256SUMS.txt) · [Código-fonte](https://github.com/ZoinMNZ/chevette-native-updates/releases/download/v1.0.0/chevette-source-v1.0.0.zip)
 
 ## Primeira instalação
 
-Quando a primeira versão estiver disponível em [Versões](https://github.com/ZoinMNZ/chevette-native-updates/releases), baixe o arquivo `chevette-win64.zip` e confira o SHA-256 em `SHA256SUMS.txt`. Extraia a pasta completa em um local novo e abra `chevette-native-launcher.exe`. Mantenha o motor, o launcher e os shaders da mesma versão juntos.
+1. Baixe `chevette-win64.zip` e confira a soma em `SHA256SUMS.txt`. Os executáveis desta versão não têm assinatura Authenticode.
+2. Extraia a pasta `chevette-amd-1.0.0` em um local novo. Abra `chevette-native-launcher.exe` com o motor e os shaders ao lado.
+3. Selecione a pasta do jogo e confira o caminho dos dados. Quem vem da 1.2.4 deve preservar a instalação anterior e usar uma cópia dos saves. Feche os dois programas antes de copiar arquivos.
+4. Aguarde a preparação de shaders. A linha Nativo usa cache v2 e aprende combinações adicionais durante a partida. Deixe o motor criar o cache em vez de copiar o da 1.2.4.
 
-A edição Nativo tem numeração própria. Quem usa o Chevette AMD 1.2.4 deve manter a instalação antiga separada e guardar uma cópia dos saves antes da migração. As atualizações seguintes serão oferecidas pelo launcher nativo.
+A linha Nativo tem numeração própria. A migração da 1.2.4 é manual. Para conferir futuras versões, use a verificação de atualizações no launcher nativo.
 
-O código-fonte correspondente e as notas de cada versão acompanharão a publicação. As notas indicarão as mudanças, as medições disponíveis, o impacto no cache de shaders e a situação da assinatura dos executáveis.
+## Histórico
+
+| Versão | Mudanças |
+| --- | --- |
+| [1.0.0](https://github.com/ZoinMNZ/chevette-native-updates/releases/tag/v1.0.0) | Primeira edição independente com DirectX 12, perfis AMD 8GB e AMD 16GB, ajustes personalizados, cache por console e suporte a FSR, XeSS e Kerosene. |
+
+Consulte [todas as versões](https://github.com/ZoinMNZ/chevette-native-updates/releases) para obter os pacotes, o código-fonte correspondente e os testes pendentes.
